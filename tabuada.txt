@@ -1,0 +1,20 @@
+package atividade_01;
+
+import javax.swing.JOptionPane;
+
+public class tabuada {
+
+	public static void main(String[] args) {
+
+				int numero= Integer.parseInt(JOptionPane.showInputDialog("informe um número "));
+
+				   for (int contador=0; contador <=10; contador++)
+				   {
+					   int tabuada=numero*contador;
+					   JOptionPane.showMessageDialog(null, tabuada);
+				   }
+				   
+
+			}
+	}
+
